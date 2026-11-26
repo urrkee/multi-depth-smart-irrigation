@@ -1,0 +1,9 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets (Wi-Fi passwords, MQTT credentials)
+.env
+secrets.h
